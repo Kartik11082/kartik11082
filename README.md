@@ -13,7 +13,7 @@ UT Dallas M.S. CS '26.
 - ☁️ AWS Solutions Architect & Data Engineer · Databricks Spark certified
 
 **🛠️ Things I've built**
-- [**duo-agent**](https://github.com/Kartik11082/duo-agent): always-on agent that triages GitHub issues and PRs, then asks on Telegram before acting
+- [**duo-agent**](https://github.com/Kartik11082/duo-agent): always-on agent that triages new GitHub issues, then asks on Telegram before acting
 - [**Waypoint**](https://github.com/Kartik11082/Waypoint): daily geography game built from real news, serverless on AWS with Bedrock
 - [**meeting-copilot**](https://github.com/Kartik11082/meeting-copilot): local-first meeting transcription, speaker diarization, and summaries with Whisper + Ollama
 - [**MidnightCommits**](https://github.com/Kartik11082/MidnightCommits): live GitHub commits streamed through Kafka onto a 3D day/night globe
