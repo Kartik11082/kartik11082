@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="./banner_3.png" alt="Kartik Karkera" />
-</p>
+</p> -->
 
 ### Hi, I'm Kartik 👋
 
