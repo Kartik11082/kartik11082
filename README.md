@@ -4,7 +4,7 @@
 
 ### Hi, I'm Kartik 👋
 
-I build backend and data systems. ML Engineer Intern at **Kapi Advisors**, working on constraint optimization with OR-Tools.
+I am an AI/ML Engineer Intern at **Kapi Advisors**.
 UT Dallas M.S. CS '26.
 
 **🏆 Wins**
