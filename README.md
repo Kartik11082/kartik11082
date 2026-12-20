@@ -1,3 +1,5 @@
+<img src="./banner.png" alt="Kartik Karkera — AI/ML Engineer" width="100%" />
+
 ## Hi, I'm Kartik 👋
 
 AI/ML Engineer with 2 years of experience building AI agents, data pipelines, and backend systems.
