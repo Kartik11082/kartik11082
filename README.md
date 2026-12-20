@@ -8,14 +8,14 @@ AI/ML Engineer with 2 years of experience building AI agents, data pipelines, an
 
 ### 🚀 Projects You Can Try
 
-- [**Fallout**](https://fallout-smoky.vercel.app) — Explore 187M mortgage records through natural-language queries, interactive analytics and ML forecasts.
-- [**MidnightCommits**](https://dr1j0koth1jr9.cloudfront.net/) — Watch global GitHub activity streamed onto a real-time 3D globe.
-- [**Traceline**](http://tidalfrontend.s3-website-us-east-1.amazonaws.com/) — An ML-powered pipeline inspection platform that tracks corrosion growth and predicts high-risk segments.
+- [**Fallout**](https://fallout-smoky.vercel.app) - Explore 187M mortgage records through natural-language queries, interactive analytics and ML forecasts.
+- [**MidnightCommits**](https://dr1j0koth1jr9.cloudfront.net/) - Watch global GitHub activity streamed onto a real-time 3D globe.
+- [**Traceline**](http://tidalfrontend.s3-website-us-east-1.amazonaws.com/) - An ML-powered pipeline inspection platform that tracks corrosion growth and predicts high-risk segments.
 
 ### 🏆 Achievements
 
-- 🥇 1st Place — TidalHack 2026 @ Texas A&M
-- 🥉 3rd Place — 3LC x AWS Data-Centric AI Hackathon
+- 🥇 1st Place - TidalHack 2026 @ Texas A&M
+- 🥉 3rd Place - 3LC x AWS Data-Centric AI Hackathon
 - ☁️ AWS Certified Solutions Architect Associate
 - ☁️ AWS Certified Data Engineer Associate
 - ⚡ Databricks Certified Associate Developer for Apache Spark
